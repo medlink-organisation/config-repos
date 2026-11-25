@@ -18,7 +18,7 @@ spring:
         format_sql: true
         jdbc:
           time_zone: UTC
-    org.hibernate.envers.store_data_at_delete: true
+      org.hibernate.envers.store_data_at_delete: true
  
   grpc:
     server:
