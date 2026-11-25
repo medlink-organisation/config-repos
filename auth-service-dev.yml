@@ -10,7 +10,7 @@ medlink:
 resilience4j:
   circuitbreaker:
     instances:
-      praticienService:
+      praticienGrpc:
         sliding-window-type: COUNT_BASED
         sliding-window-size: 10
         minimum-number-of-calls: 5
