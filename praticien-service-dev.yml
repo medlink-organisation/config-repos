@@ -21,3 +21,4 @@ spring:
   grpc:
     server:
       port: ${GRPC_SERVER_PORT}
+

@@ -24,3 +24,7 @@ info:
   application:
     name: Directory Service
     description: Gestion des cliniques, blocs, services médicaux et affectations des praticiens
+
+medlink:
+  seed:
+    enabled: true
