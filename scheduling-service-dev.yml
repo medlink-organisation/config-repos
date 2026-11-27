@@ -23,3 +23,11 @@ spring:
   grpc:
     server:
       port: ${GRPC_SERVER_PORT}
+    
+    client:
+      channel:
+        auth-service:
+          target: ${AUTH_GRPC_TARGET:static://auth-service:9091}
+
+        praticien-service:
+          target: ${PRATICIEN_GRPC_TARGET:static://praticien-service:9092}
