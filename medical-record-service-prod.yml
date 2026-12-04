@@ -1,0 +1,24 @@
+server:
+  port: ${SERVER_PORT:8066}
+  shutdown: graceful
+
+spring:
+  flyway:
+    enabled: true
+    clean-disabled: true
+
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+
+clamav:
+  host: ${CLAMAV_HOST:clamav.platform.svc.cluster.local}
+  port: ${CLAMAV_PORT:3310}
+  timeout: ${CLAMAV_TIMEOUT:30000}
+
+minio:
+  allow-http: true
