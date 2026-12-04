@@ -2,6 +2,9 @@ server:
   port: ${SERVER_PORT:8060}
 
 spring:
+  flyway:
+    enabled: false
+
   jpa:
     show-sql: false
     hibernate:
