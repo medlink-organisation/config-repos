@@ -1,0 +1,12 @@
+server:
+  port: ${SERVER_PORT:8065}
+  shutdown: graceful
+
+spring:
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: false

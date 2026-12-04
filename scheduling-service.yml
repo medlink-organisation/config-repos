@@ -1,0 +1,33 @@
+server:
+  port: 8065
+  shutdown: graceful
+spring:
+  datasource: 
+    url: ${SCHEDULING_DATASOURCE_URL}
+    username: ${SCHEDULING_DATASOURCE_USERNAME}
+    password: ${SCHEDULING_DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+      org.hibernate.envers.store_data_at_delete: true
+
+ 
+  grpc:
+    server:
+      port: ${GRPC_SERVER_PORT}
+    
+    client:
+      channel:
+        auth-service:
+          target: ${AUTH_GRPC_TARGET:static://auth-service:9091}
+
+        praticien-service:
+          target: ${PRATICIEN_GRPC_TARGET:static://praticien-service:9092}
